@@ -15,6 +15,10 @@ its own.
 | [WN11-CC-000204](https://stigaview.com/products/win11/v2r7/WN11-CC-000204/) | CAT II (medium) | Enhanced diagnostic data must be limited to the minimum required to support Windows Analytics. | [WN11-CC-000204.ps1](remediations/WN11-CC-000204.ps1) | Passed on Tenable rescan |
 | [WN11-CC-000195](https://stigaview.com/products/win11/v2r7/WN11-CC-000195/) | CAT II (medium) | Enhanced anti-spoofing for facial recognition must be enabled on Windows 11. | [WN11-CC-000195.ps1](remediations/WN11-CC-000195.ps1) | Passed on Tenable rescan |
 | [WN11-CC-000326](https://stigaview.com/products/win11/v2r7/WN11-CC-000326/) | CAT II (medium) | PowerShell script block logging must be enabled on Windows 11. | [WN11-CC-000326.ps1](remediations/WN11-CC-000326.ps1) | Passed on Tenable rescan |
+| [WN11-CC-000310](https://stigaview.com/products/win11/v2r7/WN11-CC-000310/) | CAT II (medium) | Users must be prevented from changing installation options. | [WN11-CC-000310.ps1](remediations/WN11-CC-000310.ps1) | Passed on Tenable rescan |
+| [WN11-CC-000110](https://stigaview.com/products/win11/v2r7/WN11-CC-000110/) | CAT II (medium) | Printing over HTTP must be prevented. | [WN11-CC-000110.ps1](remediations/WN11-CC-000110.ps1) | Passed on Tenable rescan |
+| [WN11-CC-000090](https://stigaview.com/products/win11/v2r7/WN11-CC-000090/) | CAT II (medium) | Group Policy objects must be reprocessed even if they have not changed. | [WN11-CC-000090.ps1](remediations/WN11-CC-000090.ps1) | Passed on Tenable rescan |
+| [WN11-AU-000054](https://stigaview.com/products/win11/v2r7/WN11-AU-000054/) | CAT II (medium) | The system must be configured to audit Logon/Logoff - Account Lockout failures. | [WN11-AU-000054.ps1](remediations/WN11-AU-000054.ps1) | Passed on Tenable rescan |
 
 ## Method
 
@@ -32,8 +36,8 @@ Every script follows the same structure:
 1. **Header** with the STIG ID, a link to the requirement, and the system it was tested on.
 2. **Elevation check** that stops with a clear message if the session is not running as
    administrator.
-3. **Remediation** that creates the registry key or policy setting if it is missing and
-   sets the required value.
+3. **Remediation** that applies the required setting: a registry policy value, created
+   with its key if missing, or an advanced audit policy subcategory set with `auditpol`.
 4. **Verification** that reads the setting back and prints `PASS` or `FAIL`, returning a
    non-zero exit code on failure.
 
