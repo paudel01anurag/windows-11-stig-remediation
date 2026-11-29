@@ -1,17 +1,26 @@
 # Windows 11 DISA STIG Remediation
 
-PowerShell scripts that remediate individual DISA STIG findings on Windows 11.
+PowerShell remediations for DISA STIG findings on Windows 11, each one identified by a
+credentialed Tenable compliance scan, fixed with the script below, and confirmed closed by a
+follow-up scan.
 
-Each finding here was identified with a credentialed Tenable compliance scan against the
-DISA Microsoft Windows 11 STIG on a lab virtual machine, then fixed with the script listed
-below. One script fixes one STIG ID, so every change can be reviewed, applied and rolled
-back on its own.
+One script closes one STIG ID, so every change can be reviewed, applied and rolled back on
+its own.
 
 ## Remediations
 
-| STIG ID | Severity | Requirement | Script |
-|---|---|---|---|
-| [WN11-EP-000310](https://stigaview.com/products/win11/v2r7/WN11-EP-000310/) | CAT II (medium) | Windows 11 Kernel (Direct Memory Access) DMA Protection must be enabled. | [WN11-EP-000310.ps1](remediations/WN11-EP-000310.ps1) |
+| STIG ID | Severity | Requirement | Script | Result |
+|---|---|---|---|---|
+| [WN11-EP-000310](https://stigaview.com/products/win11/v2r7/WN11-EP-000310/) | CAT II (medium) | Windows 11 Kernel (Direct Memory Access) DMA Protection must be enabled. | [WN11-EP-000310.ps1](remediations/WN11-EP-000310.ps1) | Passed on Tenable rescan |
+
+## Method
+
+1. **Scan.** A credentialed Tenable scan audits the host against the DISA Microsoft
+   Windows 11 STIG and reports the failed checks.
+2. **Remediate.** The script for the failed STIG ID applies the required setting.
+3. **Verify on the host.** The script reads the setting back and reports `PASS` or `FAIL`.
+4. **Rescan.** A second Tenable scan confirms the check now passes. Only remediations that
+   passed the rescan are published here.
 
 ## How the scripts are built
 
@@ -33,21 +42,14 @@ Run from an elevated PowerShell session on the target machine:
 .\remediations\WN11-EP-000310.ps1
 ```
 
-Expected output:
+Output:
 
 ```text
 PASS: DeviceEnumerationPolicy = 0 (REG_DWORD) at HKLM:\SOFTWARE\Policies\Microsoft\Windows\Kernel DMA Protection
 ```
 
-Rescan the machine afterwards to confirm the finding is closed.
+## Environment
 
-## Test environment
-
-- Microsoft Windows 11 Pro 25H2 (build 10.0.26200), Azure virtual machine
+- Microsoft Windows 11 Pro 25H2 (build 10.0.26200), Azure virtual machine, LogN Pacific Cyber Range
 - Windows PowerShell 5.1
-- Tenable Vulnerability Management, credentialed scan with the DISA Windows 11 STIG audit
-
-## Notes
-
-These scripts were written and tested in a lab. Review each one and test it in a
-non-production environment before applying it to systems you are responsible for.
+- Tenable Vulnerability Management, credentialed scan with the DISA Microsoft Windows 11 STIG audit
