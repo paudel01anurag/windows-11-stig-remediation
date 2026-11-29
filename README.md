@@ -37,17 +37,13 @@ Every script follows the same structure:
 
 ## Usage
 
-Run from an elevated PowerShell session on the target machine:
+Run the script for the STIG ID from an elevated PowerShell session on the target machine:
 
 ```powershell
-.\remediations\WN11-EP-000310.ps1
+.emediations\WN11-EP-000310.ps1
 ```
 
-Output:
-
-```text
-PASS: DeviceEnumerationPolicy = 0 (REG_DWORD) at HKLM:\SOFTWARE\Policies\Microsoft\Windows\Kernel DMA Protection
-```
+Each script prints `PASS` with the setting it applied, or `FAIL` with the value it found.
 
 ## Environment
 
