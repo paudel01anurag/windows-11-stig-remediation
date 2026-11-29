@@ -40,7 +40,7 @@ Every script follows the same structure:
 Run the script for the STIG ID from an elevated PowerShell session on the target machine:
 
 ```powershell
-.emediations\WN11-EP-000310.ps1
+.\remediations\WN11-EP-000310.ps1
 ```
 
 Each script prints `PASS` with the setting it applied, or `FAIL` with the value it found.
