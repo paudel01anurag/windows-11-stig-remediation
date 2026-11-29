@@ -43,16 +43,6 @@ Every script follows the same structure:
 4. **Verification** that reads the setting back and prints `PASS` or `FAIL`, returning a
    non-zero exit code on failure.
 
-## Usage
-
-Run the script for the STIG ID from an elevated PowerShell session on the target machine:
-
-```powershell
-.\remediations\WN11-EP-000310.ps1
-```
-
-Each script prints `PASS` with the setting it applied, or `FAIL` with the value it found.
-
 ## Environment
 
 - Microsoft Windows 11 Pro 25H2 (build 10.0.26200), Azure virtual machine, LogN Pacific Cyber Range
