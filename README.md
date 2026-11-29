@@ -12,6 +12,7 @@ its own.
 | STIG ID | Severity | Requirement | Script | Result |
 |---|---|---|---|---|
 | [WN11-EP-000310](https://stigaview.com/products/win11/v2r7/WN11-EP-000310/) | CAT II (medium) | Windows 11 Kernel (Direct Memory Access) DMA Protection must be enabled. | [WN11-EP-000310.ps1](remediations/WN11-EP-000310.ps1) | Passed on Tenable rescan |
+| [WN11-CC-000204](https://stigaview.com/products/win11/v2r7/WN11-CC-000204/) | CAT II (medium) | Enhanced diagnostic data must be limited to the minimum required to support Windows Analytics. | [WN11-CC-000204.ps1](remediations/WN11-CC-000204.ps1) | Passed on Tenable rescan |
 
 ## Method
 
