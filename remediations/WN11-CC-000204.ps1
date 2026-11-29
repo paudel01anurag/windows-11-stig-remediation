@@ -6,8 +6,8 @@
     Author          : Anurag Paudel
     LinkedIn        : linkedin.com/in/paudel01anurag/
     GitHub          : github.com/paudel01anurag
-    Date Created    : 2026-11-29
-    Last Modified   : 2026-11-29
+    Date Created    : 2026-11-28
+    Last Modified   : 2026-11-28
     Version         : 1.0
     CVEs            : N/A
     Plugin IDs      : N/A
@@ -15,7 +15,7 @@
     Documentation   : https://stigaview.com/products/win11/v2r7/WN11-CC-000204/
 
 .TESTED ON
-    Date(s) Tested  : 2026-11-29
+    Date(s) Tested  : 2026-11-28
     Tested By       : Anurag Paudel
     Systems Tested  : Microsoft Windows 11 Pro 25H2 (Build 10.0.26200)
     PowerShell Ver. : 5.1.26100.9818

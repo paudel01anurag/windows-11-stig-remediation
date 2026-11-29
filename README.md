@@ -1,6 +1,6 @@
 # Windows 11 DISA STIG Remediation
 
-PowerShell remediations for DISA STIG findings on Windows 11, each one identified by a
+Ten PowerShell remediations for DISA STIG findings on Windows 11, each one identified by a
 credentialed Tenable compliance scan, fixed with the script below, and confirmed closed by a
 follow-up scan.
 
@@ -19,6 +19,8 @@ its own.
 | [WN11-CC-000110](https://stigaview.com/products/win11/v2r7/WN11-CC-000110/) | CAT II (medium) | Printing over HTTP must be prevented. | [WN11-CC-000110.ps1](remediations/WN11-CC-000110.ps1) | Passed on Tenable rescan |
 | [WN11-CC-000090](https://stigaview.com/products/win11/v2r7/WN11-CC-000090/) | CAT II (medium) | Group Policy objects must be reprocessed even if they have not changed. | [WN11-CC-000090.ps1](remediations/WN11-CC-000090.ps1) | Passed on Tenable rescan |
 | [WN11-AU-000054](https://stigaview.com/products/win11/v2r7/WN11-AU-000054/) | CAT II (medium) | The system must be configured to audit Logon/Logoff - Account Lockout failures. | [WN11-AU-000054.ps1](remediations/WN11-AU-000054.ps1) | Passed on Tenable rescan |
+| [WN11-CC-000105](https://stigaview.com/products/win11/v2r7/WN11-CC-000105/) | CAT II (medium) | Web publishing and online ordering wizards must be prevented from downloading a list of providers. | [WN11-CC-000105.ps1](remediations/WN11-CC-000105.ps1) | Passed on Tenable rescan |
+| [WN11-SO-000190](https://stigaview.com/products/win11/v2r7/WN11-SO-000190/) | CAT II (medium) | Kerberos encryption types must be configured to prevent the use of DES and RC4 encryption suites. | [WN11-SO-000190.ps1](remediations/WN11-SO-000190.ps1) | Passed on Tenable rescan |
 
 ## Method
 
